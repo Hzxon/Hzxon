@@ -1,9 +1,9 @@
 # Jiro Nathan Lee
 
-CS Student
+CS Student<br>
 AI & Automation Enthusiast
 
-## I code with
+## Tech Stack
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" height="40">
